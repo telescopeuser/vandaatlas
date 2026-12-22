@@ -1,0 +1,4 @@
+Contact: mailto:james@vandaatlas.org
+Expires: 2027-12-08T00:00:00.000Z
+Preferred-Languages: en, zh
+Canonical: https://www.vandaatlas.org/.well-known/security.txt

@@ -1,0 +1,8 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vanda Atlas//Inclusive events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vanda Atlas inclusive events
+X-WR-TIMEZONE:Asia/Singapore
+END:VCALENDAR
