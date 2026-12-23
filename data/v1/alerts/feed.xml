@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
 <title>Vanda Atlas · Atlas Alerts</title><link>https://telescopeuser.github.io/vandaatlas/alerts/</link>
-<description>Official advisories for the disability and special-needs community in Singapore. Each one names its official source and says how it was checked.</description>
+<description>Advisories based on official data, for the disability and special-needs community in Singapore. Each one names its official source and says how it was checked.</description>
 <language>en-sg</language>
+<item><title>Weather: thundery showers expected in many areas</title><link>https://www.weather.gov.sg/</link><guid isPermaLink="false">adv_8c80ef90-939b-48b3-9f01-b3a22e0d7ab6</guid><pubDate>Wed, 23 Dec 2026 06:46:21 GMT</pubDate><description>NEA&apos;s 2-hour forecast shows thundery showers for many areas. If you are travelling to an event, allow extra time, and check with the organiser if it is outdoors. Latest forecast: www.weather.gov.sg.
 
+Written by a fixed rule from the official data and checked automatically. A person has not reviewed it yet.
+
+Contains information from the National Environment Agency&apos;s 2-hour weather forecast, accessed on 23 Dec 2026 from data.gov.sg, which is made available under the terms of the Singapore Open Data Licence version 1.0 (https://data.gov.sg/open-data-licence).</description></item>
 </channel></rss>
