@@ -1,6 +1,6 @@
 :HL["/vandaatlas/_next/static/chunks/2br0pf2cdo8f1.css","style"]
 :HL["/vandaatlas/_next/static/chunks/2c0qkh4baz0cd.css","style"]
-:HL["/vandaatlas/_next/static/chunks/3aqc9eqtq8w2f.css","style"]
+:HL["/vandaatlas/_next/static/chunks/2dtrlkrdvm-y-.css","style"]
 :HL["/vandaatlas/_next/static/media/191d227036512e10-s.p.0hs6q6udzld4a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/vandaatlas/_next/static/media/38b3f57056672e96-s.p.3j-lqo2q-puhp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/vandaatlas/_next/static/media/8cccf984c8510bbf-s.p.2li_3lqay9qjq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -8,5 +8,5 @@
 :HL["/vandaatlas/logo-96.png","image",{"imageSrcSet":"/vandaatlas/logo-96.png 1x, /vandaatlas/logo-192.png 2x"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"events","h":64,"c":"$Q3"}]]
-1:[["children",{"s":{"n":"lang","t":"d","k":"ta","s":["accessibility","alerts","events","guides","news","places","privacy","sources","studio"]},"h":131120,"c":"$Q2"}]]
-0:{"b":"xNIcDmA2TQ84IsFvVn6-z","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+1:[["children",{"s":{"n":"lang","t":"d","k":"ta","s":["accessibility","alerts","events","guides","news","places","privacy","saved","sources","studio"]},"h":131120,"c":"$Q2"}]]
+0:{"b":"6u4uMqtrz4uWQX_AuII_Y","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

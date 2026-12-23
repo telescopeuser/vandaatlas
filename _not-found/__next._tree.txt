@@ -1,7 +1,7 @@
 :HL["/vandaatlas/_next/static/chunks/2br0pf2cdo8f1.css","style"]
 :HL["/vandaatlas/_next/static/chunks/2c0qkh4baz0cd.css","style"]
-:HL["/vandaatlas/_next/static/chunks/3aqc9eqtq8w2f.css","style"]
+:HL["/vandaatlas/_next/static/chunks/2dtrlkrdvm-y-.css","style"]
 :HL["/vandaatlas/logo-96.png","image",{"imageSrcSet":"/vandaatlas/logo-96.png 1x, /vandaatlas/logo-192.png 2x"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"xNIcDmA2TQ84IsFvVn6-z","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"6u4uMqtrz4uWQX_AuII_Y","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
