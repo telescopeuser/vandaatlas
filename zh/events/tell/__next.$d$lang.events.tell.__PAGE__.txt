@@ -2,30 +2,31 @@
 4:"/vandaatlas/_next/static/chunks/12zzghlqdi8c5.js"
 5:I[39756,["$4"],"default"]
 6:I[37457,["$4"],"default"]
-d:"/vandaatlas/_next/static/chunks/1l-u9plum-owj.js"
-e:"/vandaatlas/_next/static/chunks/1y1o4_tnlpzbu.js"
-f:"/vandaatlas/_next/static/chunks/2096-rv2eqyio.js"
-10:I[19030,["$d","$e","$f"],"TellEventForm"]
-11:I[97367,["$4"],"OutletBoundary"]
-12:"$Sreact.suspense"
-15:"ViewportBoundary"
-16:I[97367,["$4"],"$15"]
-17:"MetadataBoundary"
-18:I[97367,["$4"],"$17"]
-19:I[27201,["$4"],"IconMark"]
+d:"/vandaatlas/_next/static/chunks/0ire405doakdt.js"
+e:"/vandaatlas/_next/static/chunks/0fro2f0j0wum9.js"
+f:"/vandaatlas/_next/static/chunks/1dldj51_rzsg9.js"
+10:"/vandaatlas/_next/static/chunks/2096-rv2eqyio.js"
+11:I[19030,["$d","$e","$f","$10"],"TellEventForm"]
+12:I[97367,["$4"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$4"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$4"],"$18"]
+1a:I[27201,["$4"],"IconMark"]
 8:X
 8:C
 9:X
-c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","main",null,{"id":"main","className":"wrap tell-page","children":[["$","h1",null,{"children":"告诉我们一项活动"}],["$","p",null,{"children":"您知道有哪项共融活动没有列在我们的名单上吗？请在下面写下您知道的信息。不确定的栏位可以留空。"}],["$","p",null,{"children":["$","strong",null,{"children":"本页不会发送任何内容。下面的按钮会打开您自己的电邮应用，并用您的回答写好一封电邮。请您自行阅读并发送。"}]}],["$","p",null,{"children":"请不要写入儿童或家庭的个人资料，也不要写入任何健康信息。"}],["$","$L10",null,{"locale":"zh"}],["$","p",null,{"children":"我们团队会有人阅读每一封电邮。活动要经过核查后才会列出，所以可能需要几天才会出现。"}],["$","p",null,{"children":"我们可能无法立即看到您的电邮。我们不是紧急服务机构：如遇紧急情况，请拨打 995 或 999。"}],["$","nav",null,{"className":"help-strip","aria-label":"即时帮助","children":[["$","strong",null,{"children":"需要即时帮助？"}],[["$","a","995",{"href":"tel:995","children":["995"," ",["$","span",null,{"className":"small","children":"紧急求助"}]]}],["$","a","999",{"href":"tel:999","children":["999"," ",["$","span",null,{"className":"small","children":"警察"}]]}],["$","a","1767",{"href":"tel:1767","children":["1767"," ",["$","span",null,{"className":"small","children":"新加坡援人协会（24 小时）"}]]}]]]}],["$","p",null,{"children":["$","a",null,{"href":"/vandaatlas/zh/events/","children":"返回活动"}]}]]}],[["$","script","script-0",{"src":"/vandaatlas/_next/static/chunks/2096-rv2eqyio.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$9"}}]]
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","main",null,{"id":"main","className":"wrap tell-page","children":[["$","h1",null,{"children":"告诉我们一项活动"}],["$","p",null,{"children":"您知道有哪项共融活动没有列在我们的名单上吗？请在下面写下您知道的信息。不确定的栏位可以留空。"}],["$","p",null,{"children":["$","strong",null,{"children":"本页不会发送任何内容。下面的按钮会打开您自己的电邮应用，并用您的回答写好一封电邮。请您自行阅读并发送。"}]}],["$","p",null,{"children":"请不要写入儿童或家庭的个人资料，也不要写入任何健康信息。"}],["$","$L11",null,{"locale":"zh"}],["$","p",null,{"children":"我们团队会有人阅读每一封电邮。活动要经过核查后才会列出，所以可能需要几天才会出现。"}],["$","p",null,{"children":"我们可能无法立即看到您的电邮。我们不是紧急服务机构：如遇紧急情况，请拨打 995 或 999。"}],["$","nav",null,{"className":"help-strip","aria-label":"即时帮助","children":[["$","strong",null,{"children":"需要即时帮助？"}],[["$","a","995",{"href":"tel:995","children":["995"," ",["$","span",null,{"className":"small","children":"紧急求助"}]]}],["$","a","999",{"href":"tel:999","children":["999"," ",["$","span",null,{"className":"small","children":"警察"}]]}],["$","a","1767",{"href":"tel:1767","children":["1767"," ",["$","span",null,{"className":"small","children":"新加坡援人协会（24 小时）"}]]}]]]}],["$","p",null,{"children":["$","a",null,{"href":"/vandaatlas/zh/events/","children":"返回活动"}]}]]}],[["$","script","script-0",{"src":"/vandaatlas/_next/static/chunks/2096-rv2eqyio.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$9"}}]]
 a:[["children",{"s":"tell","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
 2:[["children",{"s":"events","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
-1:[["children",{"s":{"n":"lang","t":"d","k":"zh","s":["accessibility","alerts","events","guides","news","places","privacy","saved","sources","studio"]},"h":131120,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":262224,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#26215C"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"告诉我们一项活动 — Vanda Atlas"}],["$","meta","1",{"name":"description","content":"为新加坡的自闭症人士、残障人士、照护者和家庭提供浅白易懂的新闻、活动和指引。每一项都注明核查方式。"}],["$","link","2",{"rel":"manifest","href":"/vandaatlas/manifest.webmanifest"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","meta","4",{"name":"apple-mobile-web-app-capable","content":"yes"}],["$","link","5",{"rel":"canonical","href":"https://telescopeuser.github.io/vandaatlas/zh/events/tell/"}],["$","link","6",{"rel":"alternate","hrefLang":"en-SG","href":"https://telescopeuser.github.io/vandaatlas/events/tell/"}],["$","link","7",{"rel":"alternate","hrefLang":"zh-Hans-SG","href":"https://telescopeuser.github.io/vandaatlas/zh/events/tell/"}],["$","link","8",{"rel":"alternate","hrefLang":"ms-SG","href":"https://telescopeuser.github.io/vandaatlas/ms/events/tell/"}],["$","link","9",{"rel":"alternate","hrefLang":"ta-SG","href":"https://telescopeuser.github.io/vandaatlas/ta/events/tell/"}],["$","link","10",{"rel":"alternate","hrefLang":"x-default","href":"https://telescopeuser.github.io/vandaatlas/events/tell/"}],["$","meta","11",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","12",{"name":"apple-mobile-web-app-title","content":"Vanda Atlas"}],["$","meta","13",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","14",{"rel":"apple-touch-icon","href":"/vandaatlas/apple-touch-icon.png"}],["$","$L19","15",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$9"}},"u":"$@1b","b":"6u4uMqtrz4uWQX_AuII_Y"}
-13:null
-1b:true
+1:[["children",{"s":{"n":"lang","t":"d","k":"zh","s":["accessibility","alerts","events","guides","news","past","places","privacy","saved","sources","studio"]},"h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262224,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#26215C"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"告诉我们一项活动 — Vanda Atlas"}],["$","meta","1",{"name":"description","content":"为新加坡的自闭症人士、残障人士、照护者和家庭提供浅白易懂的新闻、活动和指引。每一项都注明核查方式。"}],["$","link","2",{"rel":"manifest","href":"/vandaatlas/manifest.webmanifest"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","meta","4",{"name":"apple-mobile-web-app-capable","content":"yes"}],["$","link","5",{"rel":"canonical","href":"https://telescopeuser.github.io/vandaatlas/zh/events/tell/"}],["$","link","6",{"rel":"alternate","hrefLang":"en-SG","href":"https://telescopeuser.github.io/vandaatlas/events/tell/"}],["$","link","7",{"rel":"alternate","hrefLang":"zh-Hans-SG","href":"https://telescopeuser.github.io/vandaatlas/zh/events/tell/"}],["$","link","8",{"rel":"alternate","hrefLang":"ms-SG","href":"https://telescopeuser.github.io/vandaatlas/ms/events/tell/"}],["$","link","9",{"rel":"alternate","hrefLang":"ta-SG","href":"https://telescopeuser.github.io/vandaatlas/ta/events/tell/"}],["$","link","10",{"rel":"alternate","hrefLang":"x-default","href":"https://telescopeuser.github.io/vandaatlas/events/tell/"}],["$","meta","11",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","12",{"name":"apple-mobile-web-app-title","content":"Vanda Atlas"}],["$","meta","13",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","14",{"rel":"apple-touch-icon","href":"/vandaatlas/apple-touch-icon.png"}],["$","$L1a","15",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"u":"$@1c","b":"YpZx0OgF5oVHVOSzzYW4H"}
+14:null
+1c:true
 9:300
 9:C
 b:"$undefined"
 7:"$undefined"
-1a:"$undefined"
-14:"$undefined"
+1b:"$undefined"
+15:"$undefined"

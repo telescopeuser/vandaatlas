@@ -1,4 +1,4 @@
-Contact: mailto:james@vandaatlas.org
+Contact: mailto:info@vandaatlas.org
 Expires: 2027-12-08T00:00:00.000Z
 Preferred-Languages: en, zh
 Canonical: https://telescopeuser.github.io/vandaatlas/.well-known/security.txt

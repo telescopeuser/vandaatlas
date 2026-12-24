@@ -1,56 +1,31 @@
-1:"$Sreact.fragment"
-2:"/vandaatlas/_next/static/chunks/12zzghlqdi8c5.js"
-3:I[39756,["$2"],"default"]
-4:I[37457,["$2"],"default"]
-9:"/vandaatlas/_next/static/chunks/1l-u9plum-owj.js"
-a:"/vandaatlas/_next/static/chunks/1y1o4_tnlpzbu.js"
-b:I[64691,["$9","$a"],"ReviewProvider"]
-d:"LanguageSwitcher"
-e:I[14978,["$9","$a"],"$d"]
-f:"MachineTranslationNotice"
-10:I[68357,["$9","$a"],"$f"]
-11:I[86090,["$9","$a"],"SavedCopyNotice"]
-12:"PageErrorBoundary"
-13:I[1645,["$9","$a"],"$12"]
-21:"ViewportBoundary"
-22:I[97367,["$2"],"$21"]
-23:"MetadataBoundary"
-24:I[97367,["$2"],"$23"]
-25:"$Sreact.suspense"
-26:I[27201,["$2"],"IconMark"]
-:HL["/vandaatlas/_next/static/chunks/2br0pf2cdo8f1.css","style"]
-:HL["/vandaatlas/_next/static/chunks/2c0qkh4baz0cd.css","style"]
-:HL["/vandaatlas/_next/static/chunks/2dtrlkrdvm-y-.css","style"]
-:HL["/vandaatlas/logo-96.png","image",{"imageSrcSet":"/vandaatlas/logo-96.png 1x, /vandaatlas/logo-192.png 2x"}]
-6:X
-6:C
-7:X
-c:["$","div",null,{"className":"notice no-script","children":["$","div",null,{"className":"wrap","children":[["$","p",null,{"children":"JavaScript dimatikan dalam pelayar anda. Tanpanya, laman ini tidak dapat memaparkan radio, amaran, berita, panduan atau senarai acara. Untuk melihatnya, sila hidupkan JavaScript dan buka semula halaman ini."}],["$","p",null,{"children":["Perlukan bantuan sekarang?"," ","Kecemasan"," ",["$","a",null,{"href":"tel:995","children":"995"}]," · ","Polis"," ",["$","a",null,{"href":"tel:999","children":"999"}]," · ","Samaritans of Singapore (24 jam)"," ",["$","a",null,{"href":"tel:1767","children":"1767"}]]}]]}]}]
-1e:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L1f","p":"$@20","v":null,"s":"$7"}}]]
-1b:[["children",{"s":"guides","h":96,"d":{"r":"$L1c","p":"$@1d","v":"$6","s":"$7"},"c":"$Q1e"}]]
-8:[["children",{"s":{"n":"lang","t":"d","k":"ms","s":["accessibility","alerts","events","guides","news","places","privacy","saved","sources","studio"]},"h":131184,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/vandaatlas/_next/static/chunks/2br0pf2cdo8f1.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/vandaatlas/_next/static/chunks/2c0qkh4baz0cd.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/vandaatlas/_next/static/chunks/2dtrlkrdvm-y-.css","precedence":"next"}],["$","script","script-0",{"src":"/vandaatlas/_next/static/chunks/1l-u9plum-owj.js","async":true}],["$","script","script-1",{"src":"/vandaatlas/_next/static/chunks/1y1o4_tnlpzbu.js","async":true}]],["$","html",null,{"lang":"ms-SG","className":"Y0B7eq_variable ACrfzW_variable _0ZsmYW_variable","children":["$","body",null,{"children":[["$","$Lb",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main","children":"Langkau ke kandungan utama"}],["$","noscript",null,{"children":"$c"}],["$","$Le",null,{"locale":"ms"}],["$","header",null,{"className":"site","children":["$","div",null,{"className":"wrap","children":[["$","a",null,{"href":"/vandaatlas/ms/","className":"brand","children":[["$","img",null,{"src":"/vandaatlas/logo-96.png","srcSet":"/vandaatlas/logo-96.png 1x, /vandaatlas/logo-192.png 2x","alt":"","width":36,"height":36}],"Vanda Atlas"]}],null,["$","nav",null,{"aria-label":"Utama","children":["$","ul",null,{"children":[["$","li",null,{"children":["$","a",null,{"href":"/vandaatlas/ms/","children":"Dengar"}]}],["$","li",null,{"children":["$","a",null,{"href":"/vandaatlas/ms/events/","children":"Acara"}]}],["$","li",null,{"children":["$","a",null,{"href":"/vandaatlas/ms/news/","children":"Berita"}]}],["$","li",null,{"children":["$","a",null,{"href":"/vandaatlas/ms/guides/","children":"Panduan"}]}],["$","li",null,{"children":["$","a",null,{"href":"/vandaatlas/ms/alerts/","children":"Amaran"}]}],false]}]}]]}]}],["$","$L10",null,{"locale":"ms"}],["$","$L11",null,{"locale":"ms"}],["$","$L13",null,{"locale":"ms","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}],["$","footer",null,{"className":"site","children":["$","div",null,{"className":"wrap","children":[["$","p",null,{"className":"help-line","children":["Perlukan bantuan sekarang?"," ","Kecemasan"," ",["$","a",null,{"href":"tel:995","children":"995"}]," · ","Polis"," ",["$","a",null,{"href":"tel:999","children":"999"}]," ·"," ","Samaritans of Singapore (24 jam)"," ",["$","a",null,{"href":"tel:1767","children":"1767"}]]}],null,["$","nav",null,{"aria-label":"Pengaki","children":[["$","ul",null,{"className":"footer-links","children":[["$","li",null,{"children":["$","a",null,{"href":"/vandaatlas/ms/saved/","children":"Senarai saya"}]}],["$","li",null,{"children":["$","a",null,{"href":"/vandaatlas/ms/#composer-title","children":"Maklum balas dan pembetulan"}]}],["$","li",null,{"children":["$","a",null,{"href":"mailto:james@vandaatlas.org","children":"Hubungi kami"}]}],["$","li",null,{"children":["$","a",null,{"href":"/vandaatlas/ms/accessibility/","children":"Kebolehcapaian"}]}],["$","li",null,{"children":["$","a",null,{"href":"/vandaatlas/ms/privacy/","children":"Kenyataan privasi"}]}],["$","li",null,{"children":["$","a",null,{"href":"/vandaatlas/ms/sources/","children":"Sumber yang kami baca"}]}],["$","li",null,{"children":["$","a",null,{"href":"/vandaatlas/.well-known/security.txt","hrefLang":"en","children":"Laporkan kelemahan keselamatan"}]}],["$","li",null,{"className":"install-link","children":"$L14"}]]}],"$L15"]}],"$L16","$L17","$L18"]}]}]]}],"$L19"]}]}]]}],"p":"$@1a","v":null,"s":"$7"},"c":"$Q1b"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#26215C"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Panduan · Vanda Atlas"}],["$","meta","1",{"name":"description","content":"Berita, aktiviti dan panduan yang mudah difahami untuk orang autistik, orang kurang upaya, penjaga dan keluarga di Singapura. Setiap item menyatakan cara ia disemak."}],["$","link","2",{"rel":"manifest","href":"/vandaatlas/manifest.webmanifest"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","meta","4",{"name":"apple-mobile-web-app-capable","content":"yes"}],["$","link","5",{"rel":"canonical","href":"https://telescopeuser.github.io/vandaatlas/ms/guides/"}],["$","link","6",{"rel":"alternate","hrefLang":"en-SG","href":"https://telescopeuser.github.io/vandaatlas/guides/"}],["$","link","7",{"rel":"alternate","hrefLang":"zh-Hans-SG","href":"https://telescopeuser.github.io/vandaatlas/zh/guides/"}],["$","link","8",{"rel":"alternate","hrefLang":"ms-SG","href":"https://telescopeuser.github.io/vandaatlas/ms/guides/"}],["$","link","9",{"rel":"alternate","hrefLang":"ta-SG","href":"https://telescopeuser.github.io/vandaatlas/ta/guides/"}],["$","link","10",{"rel":"alternate","hrefLang":"x-default","href":"https://telescopeuser.github.io/vandaatlas/guides/"}],["$","meta","11",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","12",{"name":"apple-mobile-web-app-title","content":"Vanda Atlas"}],["$","meta","13",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","14",{"rel":"apple-touch-icon","href":"/vandaatlas/apple-touch-icon.png"}],["$","$L26","15",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@27","v":null,"s":"$7"}},"u":"$@28","b":"6u4uMqtrz4uWQX_AuII_Y"}
-29:"/vandaatlas/_next/static/chunks/2ae9xt94qe1n9.js"
-2a:I[91574,["$9","$a","$29"],"LastUpdated"]
-2b:I[64691,["$9","$a"],"ReviewText"]
-2c:"RegisterServiceWorker"
-2d:I[64019,["$9","$a"],"$2c"]
-2e:I[31696,["$9","$a","$29"],"GuidesList"]
-2f:I[97367,["$2"],"OutletBoundary"]
-14:["$","a",null,{"href":"/vandaatlas/ms/#install-title","children":"Pasang aplikasi"}]
-15:["$","ul",null,{"className":"footer-links","children":[["$","li","alerts.rss",{"children":["$","a",null,{"href":"/vandaatlas/data/v1/alerts/feed.xml","children":"Suapan amaran (RSS)"}]}],["$","li","follow.eventsRss",{"children":["$","a",null,{"href":"/vandaatlas/data/v1/events/feed.xml","children":"Suapan acara (RSS)"}]}],["$","li","follow.calendar",{"children":["$","a",null,{"href":"/vandaatlas/data/v1/events.ics","children":"Acara untuk aplikasi kalendar anda (ICS)"}]}],["$","li","follow.newsRss",{"children":["$","a",null,{"href":"/vandaatlas/data/v1/news.xml","children":"Suapan berita (RSS)"}]}],["$","li","follow.guidesRss",{"children":["$","a",null,{"href":"/vandaatlas/data/v1/guides.xml","children":"Suapan panduan (RSS)"}]}],["$","li","alerts.podcast",{"children":["$","a",null,{"href":"/vandaatlas/data/v1/broadcast/feed.xml","children":"Atlas Live sebagai podcast"}]}]]}]
-16:["$","$L2a",null,{"locale":"ms"}]
-17:["$","p",null,{"children":[[["$","$L2b",null,{"locale":"ms","people":"footer.checked","interim":"footer.checkedInterim"}]," "],"Ini bukan perkhidmatan klinikal: kami tidak memberi nasihat diagnosis, perubatan, undang-undang atau kelayakan muktamad."]}]
-18:["$","p",null,{"children":"© 2026 Vanda Atlas Limited (dalam proses penubuhan)"}]
-19:["$","$L2d",null,{}]
-1c:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}]
-1f:["$","$1","c",{"children":[["$","main",null,{"id":"main","className":"wrap narrow","children":[["$","h1",null,{"children":"Panduan"}],["$","p",null,{"children":"Panduan ringkas tentang skim, perkhidmatan dan sokongan di Singapura. Setiap satu ialah ringkasan dengan kata-kata kami sendiri. Ia menyatakan sumbernya dan mempunyai pautan ke halaman penuh."}],["$","p",null,{"className":"guides-english","children":"Sebahagian kandungan belum tersedia dalam bahasa ini dan dipaparkan dalam bahasa Inggeris."}],["$","p",null,{"children":["$","a",null,{"href":"/vandaatlas/ms/sources/","children":"Sumber yang kami baca, dan atas dasar apa"}]}],["$","$L2e",null,{"locale":"ms"}],["$","$L2a",null,{"locale":"ms"}]]}],[["$","script","script-0",{"src":"/vandaatlas/_next/static/chunks/2ae9xt94qe1n9.js","async":true}]],["$","$L2f",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@30"}]}]]}]
-7:300
-30:null
-28:true
-7:C
-1d:"$undefined"
-5:"$undefined"
-27:"$undefined"
-20:"$undefined"
+3:"$Sreact.fragment"
+4:"/vandaatlas/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/vandaatlas/_next/static/chunks/0ire405doakdt.js"
+c:"/vandaatlas/_next/static/chunks/0fro2f0j0wum9.js"
+d:"/vandaatlas/_next/static/chunks/1dldj51_rzsg9.js"
+e:"/vandaatlas/_next/static/chunks/2oowurfqfuurt.js"
+f:I[31696,["$b","$c","$d","$e"],"GuidesList"]
+10:I[91574,["$b","$c","$d","$e"],"LastUpdated"]
+11:I[97367,["$4"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","main",null,{"id":"main","className":"wrap narrow","children":[["$","h1",null,{"children":"Panduan"}],["$","p",null,{"children":"Panduan ringkas tentang skim, perkhidmatan dan sokongan di Singapura. Setiap satu ialah ringkasan dengan kata-kata kami sendiri. Ia menyatakan sumbernya dan mempunyai pautan ke halaman penuh."}],["$","p",null,{"className":"guides-english","children":"Sebahagian kandungan belum tersedia dalam bahasa ini dan dipaparkan dalam bahasa Inggeris."}],["$","p",null,{"children":["$","a",null,{"href":"/vandaatlas/ms/sources/","children":"Sumber yang kami baca, dan atas dasar apa"}]}],["$","$Lf",null,{"locale":"ms"}],["$","$L10",null,{"locale":"ms"}]]}],[["$","script","script-0",{"src":"/vandaatlas/_next/static/chunks/2oowurfqfuurt.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$9"}}]]
+2:[["children",{"s":"guides","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"ms","s":["accessibility","alerts","events","guides","news","past","places","privacy","saved","sources","studio"]},"h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262224,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#26215C"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Panduan · Vanda Atlas"}],["$","meta","1",{"name":"description","content":"Berita, aktiviti dan panduan yang mudah difahami untuk orang autistik, orang kurang upaya, penjaga dan keluarga di Singapura. Setiap item menyatakan cara ia disemak."}],["$","link","2",{"rel":"manifest","href":"/vandaatlas/manifest.webmanifest"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","meta","4",{"name":"apple-mobile-web-app-capable","content":"yes"}],["$","link","5",{"rel":"canonical","href":"https://telescopeuser.github.io/vandaatlas/ms/guides/"}],["$","link","6",{"rel":"alternate","hrefLang":"en-SG","href":"https://telescopeuser.github.io/vandaatlas/guides/"}],["$","link","7",{"rel":"alternate","hrefLang":"zh-Hans-SG","href":"https://telescopeuser.github.io/vandaatlas/zh/guides/"}],["$","link","8",{"rel":"alternate","hrefLang":"ms-SG","href":"https://telescopeuser.github.io/vandaatlas/ms/guides/"}],["$","link","9",{"rel":"alternate","hrefLang":"ta-SG","href":"https://telescopeuser.github.io/vandaatlas/ta/guides/"}],["$","link","10",{"rel":"alternate","hrefLang":"x-default","href":"https://telescopeuser.github.io/vandaatlas/guides/"}],["$","meta","11",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","12",{"name":"apple-mobile-web-app-title","content":"Vanda Atlas"}],["$","meta","13",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","14",{"rel":"apple-touch-icon","href":"/vandaatlas/apple-touch-icon.png"}],["$","$L19","15",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$9"}},"u":"$@1b","b":"YpZx0OgF5oVHVOSzzYW4H"}
+13:null
+1b:true
+9:300
+9:C
+7:"$undefined"
 1a:"$undefined"
+14:"$undefined"
