@@ -5,4 +5,22 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Vanda Atlas inclusive events
 X-WR-TIMEZONE:Asia/Singapore
+BEGIN:VEVENT
+UID:event_inbox_946ba285adb5fa5489a3@vandaatlas.org
+DTSTAMP:20261226T074305Z
+DTSTART:20270107T120000Z
+DTEND:20270107T130000Z
+SUMMARY:Webinar: Transition from Secondary to Tertiary Education
+LOCATION:Online (Zoom)
+URL:https://www.caring.sg/events/?e=webinar-transition-from-secondary-to-te
+ rtiary-education-2027-01-07
+DESCRIPTION:Thu\, 7 Jan 2027\, 8:00 – 9:00 pm · Online (Zoom) · B
+ y CaringSG · Cost: Free · Who it is for: not stated · Ages: not stated 
+ · Language: not stated.\nAccess: Not recorded by us (wheelchair\, quiet s
+ pace\, sign language). Please ask the organiser.\nWritten by AI from the s
+ ource's own page and checked automatically. A person has not reviewed it y
+ et.\nDetails can change: please check with the organiser.\nListed by Vanda
+  Atlas: https://telescopeuser.github.io/vandaatlas/events/view/?id=event_i
+ nbox_946ba285adb5fa5489a3
+END:VEVENT
 END:VCALENDAR
