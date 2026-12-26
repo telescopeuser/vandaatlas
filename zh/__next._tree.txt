@@ -1,6 +1,6 @@
 :HL["/vandaatlas/_next/static/chunks/2br0pf2cdo8f1.css","style"]
 :HL["/vandaatlas/_next/static/chunks/2c0qkh4baz0cd.css","style"]
-:HL["/vandaatlas/_next/static/chunks/2y-diq2y5zhag.css","style"]
+:HL["/vandaatlas/_next/static/chunks/3sug3jthal1jd.css","style"]
 :HL["/vandaatlas/_next/static/media/191d227036512e10-s.p.0hs6q6udzld4a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/vandaatlas/_next/static/media/38b3f57056672e96-s.p.3j-lqo2q-puhp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/vandaatlas/_next/static/media/8cccf984c8510bbf-s.p.2li_3lqay9qjq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -8,4 +8,4 @@
 :HL["/vandaatlas/logo-96.png","image",{"imageSrcSet":"/vandaatlas/logo-96.png 1x, /vandaatlas/logo-192.png 2x"}]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"zh","s":["accessibility","alerts","events","guides","news","past","places","privacy","saved","sources","studio","talks"]},"h":131120,"c":"$Q2"}]]
-0:{"b":"SWUf4muvqvhxRnvEF18p7","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"INyalPDfM-gj23TvpQGAt","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
